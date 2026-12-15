@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panrvisian | 个人主页</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #18181b;
+      --muted: #71717a;
+      --border: #e4e4e7;
+      --card-bg: #fafafa;
+      --accent: #2563eb;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --card-bg: #121215;
+        --accent: #60a5fa;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 4rem 1.5rem;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 3rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .links {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .links a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .links a:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    section {
+      margin-bottom: 2.75rem;
+    }
+
+    h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      font-size: 0.98rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      transition: border-color 0.2s;
+    }
+
+    .card:hover {
+      border-color: var(--muted);
+    }
+
+    .card-title {
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .card-title a:hover {
+      color: var(--accent);
+    }
+
+    .card-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Panrvisian</h1>
+      <p class="subtitle">探索技术、硬件与日常记录的个人空间。</p>
+      <div class="links">
+        <a href="https://github.com/panrvisian" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:your-email@example.com">Email</a>
+        <a href="#projects">Projects</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>关于我 / About</h2>
+      <p>
+        你好，这是我的个人主页。我专注于集成电路设计与软件开发，热衷于折腾技术工具、构建实用的小应用，也喜欢在业余时间进行长距离骑行训练。
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>项目与记录 / Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-title">
+            <a href="https://github.com/panrvisian" target="_blank" rel="noopener">项目名称一 ↗</a>
+          </div>
+          <p class="card-desc">在这里简短描述你的项目功能、技术栈或设计思路。</p>
+        </div>
+        <div class="card">
+          <div class="card-title">
+            <a href="https://github.com/panrvisian" target="_blank" rel="noopener">项目名称二 ↗</a>
+          </div>
+          <p class="card-desc">可以放开源仓库链接、实验笔记或个人工具展示。</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Panrvisian · Hosted on GitHub Pages
+    </footer>
+  </div>
+</body>
+</html>
